@@ -1,0 +1,11 @@
+{
+  "best_epoch": 30,
+  "best_val_loss": 0.06043586641550064,
+  "test_loss": 0.06683805197477341,
+  "test_accuracy": null,
+  "smoke": false,
+  "train_samples": 600,
+  "val_samples": 200,
+  "test_samples": 200,
+  "parameters": 4
+}
